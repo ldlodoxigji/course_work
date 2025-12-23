@@ -1,0 +1,3817 @@
+{
+  "db": {
+    "db": "bd_one",
+    "version": "PostgreSQL 17.6 on x86_64-windows, compiled by msvc-19.44.35213, 64-bit",
+    "current_user": "postgres"
+  },
+  "schemas": [
+    {
+      "schema_name": "public"
+    }
+  ],
+  "objects": {
+    "tables": [
+      {
+        "schema_name": "public",
+        "table_name": "app_user_establishment",
+        "rls_enabled": false,
+        "rls_forced": false
+      },
+      {
+        "schema_name": "public",
+        "table_name": "category_of_dishes",
+        "rls_enabled": false,
+        "rls_forced": false
+      },
+      {
+        "schema_name": "public",
+        "table_name": "city",
+        "rls_enabled": false,
+        "rls_forced": false
+      },
+      {
+        "schema_name": "public",
+        "table_name": "dish",
+        "rls_enabled": false,
+        "rls_forced": false
+      },
+      {
+        "schema_name": "public",
+        "table_name": "dish_ingredients",
+        "rls_enabled": false,
+        "rls_forced": false
+      },
+      {
+        "schema_name": "public",
+        "table_name": "employee",
+        "rls_enabled": false,
+        "rls_forced": false
+      },
+      {
+        "schema_name": "public",
+        "table_name": "establishment",
+        "rls_enabled": false,
+        "rls_forced": false
+      },
+      {
+        "schema_name": "public",
+        "table_name": "ingredient",
+        "rls_enabled": false,
+        "rls_forced": false
+      },
+      {
+        "schema_name": "public",
+        "table_name": "menu",
+        "rls_enabled": false,
+        "rls_forced": false
+      },
+      {
+        "schema_name": "public",
+        "table_name": "menu_content",
+        "rls_enabled": false,
+        "rls_forced": false
+      },
+      {
+        "schema_name": "public",
+        "table_name": "order_personal",
+        "rls_enabled": true,
+        "rls_forced": true
+      },
+      {
+        "schema_name": "public",
+        "table_name": "order_special_requests",
+        "rls_enabled": false,
+        "rls_forced": false
+      },
+      {
+        "schema_name": "public",
+        "table_name": "position",
+        "rls_enabled": false,
+        "rls_forced": false
+      },
+      {
+        "schema_name": "public",
+        "table_name": "special_requests",
+        "rls_enabled": false,
+        "rls_forced": false
+      },
+      {
+        "schema_name": "public",
+        "table_name": "supplier",
+        "rls_enabled": false,
+        "rls_forced": false
+      }
+    ],
+    "views": [
+      {
+        "schema_name": "public",
+        "view_name": "cook_ingredients_view"
+      },
+      {
+        "schema_name": "public",
+        "view_name": "cook_orders_view"
+      },
+      {
+        "schema_name": "public",
+        "view_name": "manager_establishment_view"
+      },
+      {
+        "schema_name": "public",
+        "view_name": "manager_orders_view"
+      },
+      {
+        "schema_name": "public",
+        "view_name": "waiter_menu_view"
+      },
+      {
+        "schema_name": "public",
+        "view_name": "waiter_orders_view"
+      }
+    ],
+    "types": [
+      {
+        "schema_name": "public",
+        "type_name": "app_user_establishment",
+        "typtype": "c"
+      },
+      {
+        "schema_name": "public",
+        "type_name": "category_of_dishes",
+        "typtype": "c"
+      },
+      {
+        "schema_name": "public",
+        "type_name": "city",
+        "typtype": "c"
+      },
+      {
+        "schema_name": "public",
+        "type_name": "cook_ingredients_view",
+        "typtype": "c"
+      },
+      {
+        "schema_name": "public",
+        "type_name": "cook_orders_view",
+        "typtype": "c"
+      },
+      {
+        "schema_name": "public",
+        "type_name": "dish",
+        "typtype": "c"
+      },
+      {
+        "schema_name": "public",
+        "type_name": "dish_ingredients",
+        "typtype": "c"
+      },
+      {
+        "schema_name": "public",
+        "type_name": "employee",
+        "typtype": "c"
+      },
+      {
+        "schema_name": "public",
+        "type_name": "establishment",
+        "typtype": "c"
+      },
+      {
+        "schema_name": "public",
+        "type_name": "ingredient",
+        "typtype": "c"
+      },
+      {
+        "schema_name": "public",
+        "type_name": "manager_establishment_view",
+        "typtype": "c"
+      },
+      {
+        "schema_name": "public",
+        "type_name": "manager_orders_view",
+        "typtype": "c"
+      },
+      {
+        "schema_name": "public",
+        "type_name": "menu",
+        "typtype": "c"
+      },
+      {
+        "schema_name": "public",
+        "type_name": "menu_content",
+        "typtype": "c"
+      },
+      {
+        "schema_name": "public",
+        "type_name": "order_personal",
+        "typtype": "c"
+      },
+      {
+        "schema_name": "public",
+        "type_name": "order_special_requests",
+        "typtype": "c"
+      },
+      {
+        "schema_name": "public",
+        "type_name": "order_status_enum",
+        "typtype": "e"
+      },
+      {
+        "schema_name": "public",
+        "type_name": "position",
+        "typtype": "c"
+      },
+      {
+        "schema_name": "public",
+        "type_name": "special_requests",
+        "typtype": "c"
+      },
+      {
+        "schema_name": "public",
+        "type_name": "supplier",
+        "typtype": "c"
+      },
+      {
+        "schema_name": "public",
+        "type_name": "waiter_menu_view",
+        "typtype": "c"
+      },
+      {
+        "schema_name": "public",
+        "type_name": "waiter_orders_view",
+        "typtype": "c"
+      }
+    ],
+    "columns": [
+      {
+        "table_schema": "public",
+        "table_name": "app_user_establishment",
+        "column_name": "db_role_name",
+        "ordinal_position": 1,
+        "data_type": "text",
+        "udt_name": "text",
+        "is_nullable": "NO",
+        "column_default": null
+      },
+      {
+        "table_schema": "public",
+        "table_name": "app_user_establishment",
+        "column_name": "establishment_id",
+        "ordinal_position": 2,
+        "data_type": "integer",
+        "udt_name": "int4",
+        "is_nullable": "NO",
+        "column_default": null
+      },
+      {
+        "table_schema": "public",
+        "table_name": "category_of_dishes",
+        "column_name": "category_id",
+        "ordinal_position": 1,
+        "data_type": "integer",
+        "udt_name": "int4",
+        "is_nullable": "NO",
+        "column_default": "nextval('category_of_dishes_category_id_seq'::regclass)"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "category_of_dishes",
+        "column_name": "name",
+        "ordinal_position": 2,
+        "data_type": "character varying",
+        "udt_name": "varchar",
+        "is_nullable": "NO",
+        "column_default": null
+      },
+      {
+        "table_schema": "public",
+        "table_name": "city",
+        "column_name": "city_id",
+        "ordinal_position": 1,
+        "data_type": "integer",
+        "udt_name": "int4",
+        "is_nullable": "NO",
+        "column_default": "nextval('city_city_id_seq'::regclass)"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "city",
+        "column_name": "name",
+        "ordinal_position": 2,
+        "data_type": "character varying",
+        "udt_name": "varchar",
+        "is_nullable": "NO",
+        "column_default": null
+      },
+      {
+        "table_schema": "public",
+        "table_name": "cook_ingredients_view",
+        "column_name": "ingredient_id",
+        "ordinal_position": 1,
+        "data_type": "integer",
+        "udt_name": "int4",
+        "is_nullable": "YES",
+        "column_default": null
+      },
+      {
+        "table_schema": "public",
+        "table_name": "cook_ingredients_view",
+        "column_name": "name",
+        "ordinal_position": 2,
+        "data_type": "character varying",
+        "udt_name": "varchar",
+        "is_nullable": "YES",
+        "column_default": null
+      },
+      {
+        "table_schema": "public",
+        "table_name": "cook_ingredients_view",
+        "column_name": "stock_quantity",
+        "ordinal_position": 3,
+        "data_type": "integer",
+        "udt_name": "int4",
+        "is_nullable": "YES",
+        "column_default": null
+      },
+      {
+        "table_schema": "public",
+        "table_name": "cook_ingredients_view",
+        "column_name": "supplier",
+        "ordinal_position": 4,
+        "data_type": "character varying",
+        "udt_name": "varchar",
+        "is_nullable": "YES",
+        "column_default": null
+      },
+      {
+        "table_schema": "public",
+        "table_name": "cook_orders_view",
+        "column_name": "order_id",
+        "ordinal_position": 1,
+        "data_type": "integer",
+        "udt_name": "int4",
+        "is_nullable": "YES",
+        "column_default": null
+      },
+      {
+        "table_schema": "public",
+        "table_name": "cook_orders_view",
+        "column_name": "dish_id",
+        "ordinal_position": 2,
+        "data_type": "integer",
+        "udt_name": "int4",
+        "is_nullable": "YES",
+        "column_default": null
+      },
+      {
+        "table_schema": "public",
+        "table_name": "cook_orders_view",
+        "column_name": "dish_name",
+        "ordinal_position": 3,
+        "data_type": "character varying",
+        "udt_name": "varchar",
+        "is_nullable": "YES",
+        "column_default": null
+      },
+      {
+        "table_schema": "public",
+        "table_name": "cook_orders_view",
+        "column_name": "quantity",
+        "ordinal_position": 4,
+        "data_type": "integer",
+        "udt_name": "int4",
+        "is_nullable": "YES",
+        "column_default": null
+      },
+      {
+        "table_schema": "public",
+        "table_name": "cook_orders_view",
+        "column_name": "order_datetime",
+        "ordinal_position": 5,
+        "data_type": "timestamp without time zone",
+        "udt_name": "timestamp",
+        "is_nullable": "YES",
+        "column_default": null
+      },
+      {
+        "table_schema": "public",
+        "table_name": "cook_orders_view",
+        "column_name": "status",
+        "ordinal_position": 6,
+        "data_type": "USER-DEFINED",
+        "udt_name": "order_status_enum",
+        "is_nullable": "YES",
+        "column_default": null
+      },
+      {
+        "table_schema": "public",
+        "table_name": "cook_orders_view",
+        "column_name": "custom_note",
+        "ordinal_position": 7,
+        "data_type": "text",
+        "udt_name": "text",
+        "is_nullable": "YES",
+        "column_default": null
+      },
+      {
+        "table_schema": "public",
+        "table_name": "cook_orders_view",
+        "column_name": "establishment_name",
+        "ordinal_position": 8,
+        "data_type": "character varying",
+        "udt_name": "varchar",
+        "is_nullable": "YES",
+        "column_default": null
+      },
+      {
+        "table_schema": "public",
+        "table_name": "dish",
+        "column_name": "dish_id",
+        "ordinal_position": 1,
+        "data_type": "integer",
+        "udt_name": "int4",
+        "is_nullable": "NO",
+        "column_default": "nextval('dish_dish_id_seq'::regclass)"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "dish",
+        "column_name": "name",
+        "ordinal_position": 2,
+        "data_type": "character varying",
+        "udt_name": "varchar",
+        "is_nullable": "NO",
+        "column_default": null
+      },
+      {
+        "table_schema": "public",
+        "table_name": "dish",
+        "column_name": "category_id",
+        "ordinal_position": 3,
+        "data_type": "integer",
+        "udt_name": "int4",
+        "is_nullable": "YES",
+        "column_default": null
+      },
+      {
+        "table_schema": "public",
+        "table_name": "dish",
+        "column_name": "price",
+        "ordinal_position": 4,
+        "data_type": "integer",
+        "udt_name": "int4",
+        "is_nullable": "NO",
+        "column_default": null
+      },
+      {
+        "table_schema": "public",
+        "table_name": "dish",
+        "column_name": "preparation_time",
+        "ordinal_position": 5,
+        "data_type": "interval",
+        "udt_name": "interval",
+        "is_nullable": "YES",
+        "column_default": null
+      },
+      {
+        "table_schema": "public",
+        "table_name": "dish_ingredients",
+        "column_name": "dish_id",
+        "ordinal_position": 1,
+        "data_type": "integer",
+        "udt_name": "int4",
+        "is_nullable": "NO",
+        "column_default": null
+      },
+      {
+        "table_schema": "public",
+        "table_name": "dish_ingredients",
+        "column_name": "ingredient_id",
+        "ordinal_position": 2,
+        "data_type": "integer",
+        "udt_name": "int4",
+        "is_nullable": "NO",
+        "column_default": null
+      },
+      {
+        "table_schema": "public",
+        "table_name": "dish_ingredients",
+        "column_name": "quantity",
+        "ordinal_position": 3,
+        "data_type": "numeric",
+        "udt_name": "numeric",
+        "is_nullable": "NO",
+        "column_default": "1"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "dish_ingredients",
+        "column_name": "unit",
+        "ordinal_position": 4,
+        "data_type": "character varying",
+        "udt_name": "varchar",
+        "is_nullable": "YES",
+        "column_default": "'гр'::character varying"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "employee",
+        "column_name": "employee_id",
+        "ordinal_position": 1,
+        "data_type": "integer",
+        "udt_name": "int4",
+        "is_nullable": "NO",
+        "column_default": "nextval('employee_employee_id_seq'::regclass)"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "employee",
+        "column_name": "last_name",
+        "ordinal_position": 2,
+        "data_type": "character varying",
+        "udt_name": "varchar",
+        "is_nullable": "NO",
+        "column_default": null
+      },
+      {
+        "table_schema": "public",
+        "table_name": "employee",
+        "column_name": "first_name",
+        "ordinal_position": 3,
+        "data_type": "character varying",
+        "udt_name": "varchar",
+        "is_nullable": "NO",
+        "column_default": null
+      },
+      {
+        "table_schema": "public",
+        "table_name": "employee",
+        "column_name": "middle_name",
+        "ordinal_position": 4,
+        "data_type": "character varying",
+        "udt_name": "varchar",
+        "is_nullable": "YES",
+        "column_default": null
+      },
+      {
+        "table_schema": "public",
+        "table_name": "employee",
+        "column_name": "position_id",
+        "ordinal_position": 5,
+        "data_type": "integer",
+        "udt_name": "int4",
+        "is_nullable": "YES",
+        "column_default": null
+      },
+      {
+        "table_schema": "public",
+        "table_name": "employee",
+        "column_name": "establishment_id",
+        "ordinal_position": 6,
+        "data_type": "integer",
+        "udt_name": "int4",
+        "is_nullable": "YES",
+        "column_default": null
+      },
+      {
+        "table_schema": "public",
+        "table_name": "employee",
+        "column_name": "date_of_birth",
+        "ordinal_position": 7,
+        "data_type": "date",
+        "udt_name": "date",
+        "is_nullable": "YES",
+        "column_default": null
+      },
+      {
+        "table_schema": "public",
+        "table_name": "employee",
+        "column_name": "phone",
+        "ordinal_position": 8,
+        "data_type": "character varying",
+        "udt_name": "varchar",
+        "is_nullable": "YES",
+        "column_default": null
+      },
+      {
+        "table_schema": "public",
+        "table_name": "employee",
+        "column_name": "email",
+        "ordinal_position": 9,
+        "data_type": "character varying",
+        "udt_name": "varchar",
+        "is_nullable": "YES",
+        "column_default": null
+      },
+      {
+        "table_schema": "public",
+        "table_name": "employee",
+        "column_name": "salary",
+        "ordinal_position": 10,
+        "data_type": "integer",
+        "udt_name": "int4",
+        "is_nullable": "YES",
+        "column_default": null
+      },
+      {
+        "table_schema": "public",
+        "table_name": "employee",
+        "column_name": "hire_date",
+        "ordinal_position": 11,
+        "data_type": "date",
+        "udt_name": "date",
+        "is_nullable": "YES",
+        "column_default": null
+      },
+      {
+        "table_schema": "public",
+        "table_name": "employee",
+        "column_name": "experience",
+        "ordinal_position": 12,
+        "data_type": "interval",
+        "udt_name": "interval",
+        "is_nullable": "YES",
+        "column_default": null
+      },
+      {
+        "table_schema": "public",
+        "table_name": "employee",
+        "column_name": "brief_info",
+        "ordinal_position": 13,
+        "data_type": "text",
+        "udt_name": "text",
+        "is_nullable": "YES",
+        "column_default": null
+      },
+      {
+        "table_schema": "public",
+        "table_name": "establishment",
+        "column_name": "establishment_id",
+        "ordinal_position": 1,
+        "data_type": "integer",
+        "udt_name": "int4",
+        "is_nullable": "NO",
+        "column_default": "nextval('establishment_establishment_id_seq'::regclass)"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "establishment",
+        "column_name": "name",
+        "ordinal_position": 2,
+        "data_type": "character varying",
+        "udt_name": "varchar",
+        "is_nullable": "NO",
+        "column_default": null
+      },
+      {
+        "table_schema": "public",
+        "table_name": "establishment",
+        "column_name": "address",
+        "ordinal_position": 3,
+        "data_type": "character varying",
+        "udt_name": "varchar",
+        "is_nullable": "NO",
+        "column_default": null
+      },
+      {
+        "table_schema": "public",
+        "table_name": "establishment",
+        "column_name": "postal_code",
+        "ordinal_position": 4,
+        "data_type": "character",
+        "udt_name": "bpchar",
+        "is_nullable": "YES",
+        "column_default": null
+      },
+      {
+        "table_schema": "public",
+        "table_name": "establishment",
+        "column_name": "phone",
+        "ordinal_position": 5,
+        "data_type": "character varying",
+        "udt_name": "varchar",
+        "is_nullable": "YES",
+        "column_default": null
+      },
+      {
+        "table_schema": "public",
+        "table_name": "establishment",
+        "column_name": "email",
+        "ordinal_position": 6,
+        "data_type": "character varying",
+        "udt_name": "varchar",
+        "is_nullable": "YES",
+        "column_default": null
+      },
+      {
+        "table_schema": "public",
+        "table_name": "establishment",
+        "column_name": "employee_count",
+        "ordinal_position": 7,
+        "data_type": "integer",
+        "udt_name": "int4",
+        "is_nullable": "YES",
+        "column_default": "0"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "establishment",
+        "column_name": "city_id",
+        "ordinal_position": 8,
+        "data_type": "integer",
+        "udt_name": "int4",
+        "is_nullable": "YES",
+        "column_default": null
+      },
+      {
+        "table_schema": "public",
+        "table_name": "ingredient",
+        "column_name": "ingredient_id",
+        "ordinal_position": 1,
+        "data_type": "integer",
+        "udt_name": "int4",
+        "is_nullable": "NO",
+        "column_default": "nextval('ingredient_ingredient_id_seq'::regclass)"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "ingredient",
+        "column_name": "name",
+        "ordinal_position": 2,
+        "data_type": "character varying",
+        "udt_name": "varchar",
+        "is_nullable": "NO",
+        "column_default": null
+      },
+      {
+        "table_schema": "public",
+        "table_name": "ingredient",
+        "column_name": "supplier_id",
+        "ordinal_position": 3,
+        "data_type": "integer",
+        "udt_name": "int4",
+        "is_nullable": "YES",
+        "column_default": null
+      },
+      {
+        "table_schema": "public",
+        "table_name": "ingredient",
+        "column_name": "stock_quantity",
+        "ordinal_position": 4,
+        "data_type": "integer",
+        "udt_name": "int4",
+        "is_nullable": "YES",
+        "column_default": "0"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "manager_establishment_view",
+        "column_name": "establishment_id",
+        "ordinal_position": 1,
+        "data_type": "integer",
+        "udt_name": "int4",
+        "is_nullable": "YES",
+        "column_default": null
+      },
+      {
+        "table_schema": "public",
+        "table_name": "manager_establishment_view",
+        "column_name": "name",
+        "ordinal_position": 2,
+        "data_type": "character varying",
+        "udt_name": "varchar",
+        "is_nullable": "YES",
+        "column_default": null
+      },
+      {
+        "table_schema": "public",
+        "table_name": "manager_establishment_view",
+        "column_name": "address",
+        "ordinal_position": 3,
+        "data_type": "character varying",
+        "udt_name": "varchar",
+        "is_nullable": "YES",
+        "column_default": null
+      },
+      {
+        "table_schema": "public",
+        "table_name": "manager_establishment_view",
+        "column_name": "postal_code",
+        "ordinal_position": 4,
+        "data_type": "character",
+        "udt_name": "bpchar",
+        "is_nullable": "YES",
+        "column_default": null
+      },
+      {
+        "table_schema": "public",
+        "table_name": "manager_establishment_view",
+        "column_name": "phone",
+        "ordinal_position": 5,
+        "data_type": "character varying",
+        "udt_name": "varchar",
+        "is_nullable": "YES",
+        "column_default": null
+      },
+      {
+        "table_schema": "public",
+        "table_name": "manager_establishment_view",
+        "column_name": "email",
+        "ordinal_position": 6,
+        "data_type": "character varying",
+        "udt_name": "varchar",
+        "is_nullable": "YES",
+        "column_default": null
+      },
+      {
+        "table_schema": "public",
+        "table_name": "manager_establishment_view",
+        "column_name": "employee_count",
+        "ordinal_position": 7,
+        "data_type": "integer",
+        "udt_name": "int4",
+        "is_nullable": "YES",
+        "column_default": null
+      },
+      {
+        "table_schema": "public",
+        "table_name": "manager_establishment_view",
+        "column_name": "city_id",
+        "ordinal_position": 8,
+        "data_type": "integer",
+        "udt_name": "int4",
+        "is_nullable": "YES",
+        "column_default": null
+      },
+      {
+        "table_schema": "public",
+        "table_name": "manager_orders_view",
+        "column_name": "order_id",
+        "ordinal_position": 1,
+        "data_type": "integer",
+        "udt_name": "int4",
+        "is_nullable": "YES",
+        "column_default": null
+      },
+      {
+        "table_schema": "public",
+        "table_name": "manager_orders_view",
+        "column_name": "establishment_id",
+        "ordinal_position": 2,
+        "data_type": "integer",
+        "udt_name": "int4",
+        "is_nullable": "YES",
+        "column_default": null
+      },
+      {
+        "table_schema": "public",
+        "table_name": "manager_orders_view",
+        "column_name": "dish_id",
+        "ordinal_position": 3,
+        "data_type": "integer",
+        "udt_name": "int4",
+        "is_nullable": "YES",
+        "column_default": null
+      },
+      {
+        "table_schema": "public",
+        "table_name": "manager_orders_view",
+        "column_name": "quantity",
+        "ordinal_position": 4,
+        "data_type": "integer",
+        "udt_name": "int4",
+        "is_nullable": "YES",
+        "column_default": null
+      },
+      {
+        "table_schema": "public",
+        "table_name": "manager_orders_view",
+        "column_name": "order_datetime",
+        "ordinal_position": 5,
+        "data_type": "timestamp without time zone",
+        "udt_name": "timestamp",
+        "is_nullable": "YES",
+        "column_default": null
+      },
+      {
+        "table_schema": "public",
+        "table_name": "manager_orders_view",
+        "column_name": "status",
+        "ordinal_position": 6,
+        "data_type": "USER-DEFINED",
+        "udt_name": "order_status_enum",
+        "is_nullable": "YES",
+        "column_default": null
+      },
+      {
+        "table_schema": "public",
+        "table_name": "manager_orders_view",
+        "column_name": "custom_note",
+        "ordinal_position": 7,
+        "data_type": "text",
+        "udt_name": "text",
+        "is_nullable": "YES",
+        "column_default": null
+      },
+      {
+        "table_schema": "public",
+        "table_name": "menu",
+        "column_name": "menu_id",
+        "ordinal_position": 1,
+        "data_type": "integer",
+        "udt_name": "int4",
+        "is_nullable": "NO",
+        "column_default": "nextval('menu_menu_id_seq'::regclass)"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "menu",
+        "column_name": "establishment_id",
+        "ordinal_position": 2,
+        "data_type": "integer",
+        "udt_name": "int4",
+        "is_nullable": "YES",
+        "column_default": null
+      },
+      {
+        "table_schema": "public",
+        "table_name": "menu",
+        "column_name": "name",
+        "ordinal_position": 3,
+        "data_type": "character varying",
+        "udt_name": "varchar",
+        "is_nullable": "NO",
+        "column_default": null
+      },
+      {
+        "table_schema": "public",
+        "table_name": "menu_content",
+        "column_name": "dish_id",
+        "ordinal_position": 1,
+        "data_type": "integer",
+        "udt_name": "int4",
+        "is_nullable": "NO",
+        "column_default": null
+      },
+      {
+        "table_schema": "public",
+        "table_name": "menu_content",
+        "column_name": "menu_id",
+        "ordinal_position": 2,
+        "data_type": "integer",
+        "udt_name": "int4",
+        "is_nullable": "NO",
+        "column_default": null
+      },
+      {
+        "table_schema": "public",
+        "table_name": "menu_content",
+        "column_name": "is_available",
+        "ordinal_position": 3,
+        "data_type": "boolean",
+        "udt_name": "bool",
+        "is_nullable": "YES",
+        "column_default": "true"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "order_personal",
+        "column_name": "order_id",
+        "ordinal_position": 1,
+        "data_type": "integer",
+        "udt_name": "int4",
+        "is_nullable": "NO",
+        "column_default": "nextval('order_personal_order_id_seq'::regclass)"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "order_personal",
+        "column_name": "establishment_id",
+        "ordinal_position": 2,
+        "data_type": "integer",
+        "udt_name": "int4",
+        "is_nullable": "YES",
+        "column_default": null
+      },
+      {
+        "table_schema": "public",
+        "table_name": "order_personal",
+        "column_name": "dish_id",
+        "ordinal_position": 3,
+        "data_type": "integer",
+        "udt_name": "int4",
+        "is_nullable": "YES",
+        "column_default": null
+      },
+      {
+        "table_schema": "public",
+        "table_name": "order_personal",
+        "column_name": "quantity",
+        "ordinal_position": 4,
+        "data_type": "integer",
+        "udt_name": "int4",
+        "is_nullable": "NO",
+        "column_default": null
+      },
+      {
+        "table_schema": "public",
+        "table_name": "order_personal",
+        "column_name": "order_datetime",
+        "ordinal_position": 5,
+        "data_type": "timestamp without time zone",
+        "udt_name": "timestamp",
+        "is_nullable": "NO",
+        "column_default": "CURRENT_TIMESTAMP"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "order_personal",
+        "column_name": "status",
+        "ordinal_position": 6,
+        "data_type": "USER-DEFINED",
+        "udt_name": "order_status_enum",
+        "is_nullable": "YES",
+        "column_default": "'Принят'::order_status_enum"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "order_personal",
+        "column_name": "custom_note",
+        "ordinal_position": 7,
+        "data_type": "text",
+        "udt_name": "text",
+        "is_nullable": "YES",
+        "column_default": null
+      },
+      {
+        "table_schema": "public",
+        "table_name": "order_special_requests",
+        "column_name": "order_special_id",
+        "ordinal_position": 1,
+        "data_type": "integer",
+        "udt_name": "int4",
+        "is_nullable": "NO",
+        "column_default": "nextval('order_special_requests_order_special_id_seq'::regclass)"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "order_special_requests",
+        "column_name": "order_id",
+        "ordinal_position": 2,
+        "data_type": "integer",
+        "udt_name": "int4",
+        "is_nullable": "YES",
+        "column_default": null
+      },
+      {
+        "table_schema": "public",
+        "table_name": "order_special_requests",
+        "column_name": "dish_id",
+        "ordinal_position": 3,
+        "data_type": "integer",
+        "udt_name": "int4",
+        "is_nullable": "YES",
+        "column_default": null
+      },
+      {
+        "table_schema": "public",
+        "table_name": "order_special_requests",
+        "column_name": "request_id",
+        "ordinal_position": 4,
+        "data_type": "integer",
+        "udt_name": "int4",
+        "is_nullable": "YES",
+        "column_default": null
+      },
+      {
+        "table_schema": "public",
+        "table_name": "position",
+        "column_name": "position_id",
+        "ordinal_position": 1,
+        "data_type": "integer",
+        "udt_name": "int4",
+        "is_nullable": "NO",
+        "column_default": "nextval('position_position_id_seq'::regclass)"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "position",
+        "column_name": "name",
+        "ordinal_position": 2,
+        "data_type": "character varying",
+        "udt_name": "varchar",
+        "is_nullable": "NO",
+        "column_default": null
+      },
+      {
+        "table_schema": "public",
+        "table_name": "special_requests",
+        "column_name": "request_id",
+        "ordinal_position": 1,
+        "data_type": "integer",
+        "udt_name": "int4",
+        "is_nullable": "NO",
+        "column_default": "nextval('special_requests_request_id_seq'::regclass)"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "special_requests",
+        "column_name": "name",
+        "ordinal_position": 2,
+        "data_type": "character varying",
+        "udt_name": "varchar",
+        "is_nullable": "NO",
+        "column_default": null
+      },
+      {
+        "table_schema": "public",
+        "table_name": "supplier",
+        "column_name": "supplier_id",
+        "ordinal_position": 1,
+        "data_type": "integer",
+        "udt_name": "int4",
+        "is_nullable": "NO",
+        "column_default": "nextval('supplier_supplier_id_seq'::regclass)"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "supplier",
+        "column_name": "company_name",
+        "ordinal_position": 2,
+        "data_type": "character varying",
+        "udt_name": "varchar",
+        "is_nullable": "NO",
+        "column_default": null
+      },
+      {
+        "table_schema": "public",
+        "table_name": "supplier",
+        "column_name": "phone",
+        "ordinal_position": 3,
+        "data_type": "character varying",
+        "udt_name": "varchar",
+        "is_nullable": "YES",
+        "column_default": null
+      },
+      {
+        "table_schema": "public",
+        "table_name": "supplier",
+        "column_name": "email",
+        "ordinal_position": 4,
+        "data_type": "character varying",
+        "udt_name": "varchar",
+        "is_nullable": "YES",
+        "column_default": null
+      },
+      {
+        "table_schema": "public",
+        "table_name": "waiter_menu_view",
+        "column_name": "dish_id",
+        "ordinal_position": 1,
+        "data_type": "integer",
+        "udt_name": "int4",
+        "is_nullable": "YES",
+        "column_default": null
+      },
+      {
+        "table_schema": "public",
+        "table_name": "waiter_menu_view",
+        "column_name": "dish_name",
+        "ordinal_position": 2,
+        "data_type": "character varying",
+        "udt_name": "varchar",
+        "is_nullable": "YES",
+        "column_default": null
+      },
+      {
+        "table_schema": "public",
+        "table_name": "waiter_menu_view",
+        "column_name": "price",
+        "ordinal_position": 3,
+        "data_type": "integer",
+        "udt_name": "int4",
+        "is_nullable": "YES",
+        "column_default": null
+      },
+      {
+        "table_schema": "public",
+        "table_name": "waiter_menu_view",
+        "column_name": "preparation_time",
+        "ordinal_position": 4,
+        "data_type": "interval",
+        "udt_name": "interval",
+        "is_nullable": "YES",
+        "column_default": null
+      },
+      {
+        "table_schema": "public",
+        "table_name": "waiter_menu_view",
+        "column_name": "category",
+        "ordinal_position": 5,
+        "data_type": "character varying",
+        "udt_name": "varchar",
+        "is_nullable": "YES",
+        "column_default": null
+      },
+      {
+        "table_schema": "public",
+        "table_name": "waiter_menu_view",
+        "column_name": "is_available",
+        "ordinal_position": 6,
+        "data_type": "boolean",
+        "udt_name": "bool",
+        "is_nullable": "YES",
+        "column_default": null
+      },
+      {
+        "table_schema": "public",
+        "table_name": "waiter_menu_view",
+        "column_name": "menu_name",
+        "ordinal_position": 7,
+        "data_type": "character varying",
+        "udt_name": "varchar",
+        "is_nullable": "YES",
+        "column_default": null
+      },
+      {
+        "table_schema": "public",
+        "table_name": "waiter_orders_view",
+        "column_name": "order_id",
+        "ordinal_position": 1,
+        "data_type": "integer",
+        "udt_name": "int4",
+        "is_nullable": "YES",
+        "column_default": null
+      },
+      {
+        "table_schema": "public",
+        "table_name": "waiter_orders_view",
+        "column_name": "dish_id",
+        "ordinal_position": 2,
+        "data_type": "integer",
+        "udt_name": "int4",
+        "is_nullable": "YES",
+        "column_default": null
+      },
+      {
+        "table_schema": "public",
+        "table_name": "waiter_orders_view",
+        "column_name": "quantity",
+        "ordinal_position": 3,
+        "data_type": "integer",
+        "udt_name": "int4",
+        "is_nullable": "YES",
+        "column_default": null
+      },
+      {
+        "table_schema": "public",
+        "table_name": "waiter_orders_view",
+        "column_name": "order_datetime",
+        "ordinal_position": 4,
+        "data_type": "timestamp without time zone",
+        "udt_name": "timestamp",
+        "is_nullable": "YES",
+        "column_default": null
+      },
+      {
+        "table_schema": "public",
+        "table_name": "waiter_orders_view",
+        "column_name": "status",
+        "ordinal_position": 5,
+        "data_type": "USER-DEFINED",
+        "udt_name": "order_status_enum",
+        "is_nullable": "YES",
+        "column_default": null
+      },
+      {
+        "table_schema": "public",
+        "table_name": "waiter_orders_view",
+        "column_name": "custom_note",
+        "ordinal_position": 6,
+        "data_type": "text",
+        "udt_name": "text",
+        "is_nullable": "YES",
+        "column_default": null
+      }
+    ],
+    "constraints": [
+      {
+        "schema_name": "public",
+        "table_name": "app_user_establishment",
+        "constraint_name": "app_user_establishment_establishment_id_fkey",
+        "constraint_type": "f",
+        "definition": "FOREIGN KEY (establishment_id) REFERENCES establishment(establishment_id)"
+      },
+      {
+        "schema_name": "public",
+        "table_name": "app_user_establishment",
+        "constraint_name": "app_user_establishment_pkey",
+        "constraint_type": "p",
+        "definition": "PRIMARY KEY (db_role_name)"
+      },
+      {
+        "schema_name": "public",
+        "table_name": "category_of_dishes",
+        "constraint_name": "category_of_dishes_pkey",
+        "constraint_type": "p",
+        "definition": "PRIMARY KEY (category_id)"
+      },
+      {
+        "schema_name": "public",
+        "table_name": "city",
+        "constraint_name": "city_pkey",
+        "constraint_type": "p",
+        "definition": "PRIMARY KEY (city_id)"
+      },
+      {
+        "schema_name": "public",
+        "table_name": "dish",
+        "constraint_name": "dish_category_id_fkey",
+        "constraint_type": "f",
+        "definition": "FOREIGN KEY (category_id) REFERENCES category_of_dishes(category_id)"
+      },
+      {
+        "schema_name": "public",
+        "table_name": "dish",
+        "constraint_name": "dish_pkey",
+        "constraint_type": "p",
+        "definition": "PRIMARY KEY (dish_id)"
+      },
+      {
+        "schema_name": "public",
+        "table_name": "dish_ingredients",
+        "constraint_name": "dish_ingredients_dish_id_fkey",
+        "constraint_type": "f",
+        "definition": "FOREIGN KEY (dish_id) REFERENCES dish(dish_id)"
+      },
+      {
+        "schema_name": "public",
+        "table_name": "dish_ingredients",
+        "constraint_name": "dish_ingredients_ingredient_id_fkey",
+        "constraint_type": "f",
+        "definition": "FOREIGN KEY (ingredient_id) REFERENCES ingredient(ingredient_id)"
+      },
+      {
+        "schema_name": "public",
+        "table_name": "dish_ingredients",
+        "constraint_name": "dish_ingredients_pkey",
+        "constraint_type": "p",
+        "definition": "PRIMARY KEY (dish_id, ingredient_id)"
+      },
+      {
+        "schema_name": "public",
+        "table_name": "employee",
+        "constraint_name": "employee_establishment_id_fkey",
+        "constraint_type": "f",
+        "definition": "FOREIGN KEY (establishment_id) REFERENCES establishment(establishment_id)"
+      },
+      {
+        "schema_name": "public",
+        "table_name": "employee",
+        "constraint_name": "employee_pkey",
+        "constraint_type": "p",
+        "definition": "PRIMARY KEY (employee_id)"
+      },
+      {
+        "schema_name": "public",
+        "table_name": "employee",
+        "constraint_name": "employee_position_id_fkey",
+        "constraint_type": "f",
+        "definition": "FOREIGN KEY (position_id) REFERENCES \"position\"(position_id)"
+      },
+      {
+        "schema_name": "public",
+        "table_name": "establishment",
+        "constraint_name": "establishment_city_id_fkey",
+        "constraint_type": "f",
+        "definition": "FOREIGN KEY (city_id) REFERENCES city(city_id)"
+      },
+      {
+        "schema_name": "public",
+        "table_name": "establishment",
+        "constraint_name": "establishment_pkey",
+        "constraint_type": "p",
+        "definition": "PRIMARY KEY (establishment_id)"
+      },
+      {
+        "schema_name": "public",
+        "table_name": "ingredient",
+        "constraint_name": "ingredient_pkey",
+        "constraint_type": "p",
+        "definition": "PRIMARY KEY (ingredient_id)"
+      },
+      {
+        "schema_name": "public",
+        "table_name": "ingredient",
+        "constraint_name": "ingredient_supplier_id_fkey",
+        "constraint_type": "f",
+        "definition": "FOREIGN KEY (supplier_id) REFERENCES supplier(supplier_id)"
+      },
+      {
+        "schema_name": "public",
+        "table_name": "menu",
+        "constraint_name": "menu_establishment_id_fkey",
+        "constraint_type": "f",
+        "definition": "FOREIGN KEY (establishment_id) REFERENCES establishment(establishment_id)"
+      },
+      {
+        "schema_name": "public",
+        "table_name": "menu",
+        "constraint_name": "menu_pkey",
+        "constraint_type": "p",
+        "definition": "PRIMARY KEY (menu_id)"
+      },
+      {
+        "schema_name": "public",
+        "table_name": "menu_content",
+        "constraint_name": "menu_content_dish_id_fkey",
+        "constraint_type": "f",
+        "definition": "FOREIGN KEY (dish_id) REFERENCES dish(dish_id)"
+      },
+      {
+        "schema_name": "public",
+        "table_name": "menu_content",
+        "constraint_name": "menu_content_menu_id_fkey",
+        "constraint_type": "f",
+        "definition": "FOREIGN KEY (menu_id) REFERENCES menu(menu_id)"
+      },
+      {
+        "schema_name": "public",
+        "table_name": "menu_content",
+        "constraint_name": "menu_content_pkey",
+        "constraint_type": "p",
+        "definition": "PRIMARY KEY (dish_id, menu_id)"
+      },
+      {
+        "schema_name": "public",
+        "table_name": "order_personal",
+        "constraint_name": "order_personal_dish_id_fkey",
+        "constraint_type": "f",
+        "definition": "FOREIGN KEY (dish_id) REFERENCES dish(dish_id)"
+      },
+      {
+        "schema_name": "public",
+        "table_name": "order_personal",
+        "constraint_name": "order_personal_establishment_id_fkey",
+        "constraint_type": "f",
+        "definition": "FOREIGN KEY (establishment_id) REFERENCES establishment(establishment_id)"
+      },
+      {
+        "schema_name": "public",
+        "table_name": "order_personal",
+        "constraint_name": "order_personal_pkey",
+        "constraint_type": "p",
+        "definition": "PRIMARY KEY (order_id)"
+      },
+      {
+        "schema_name": "public",
+        "table_name": "order_special_requests",
+        "constraint_name": "order_special_requests_dish_id_fkey",
+        "constraint_type": "f",
+        "definition": "FOREIGN KEY (dish_id) REFERENCES dish(dish_id)"
+      },
+      {
+        "schema_name": "public",
+        "table_name": "order_special_requests",
+        "constraint_name": "order_special_requests_order_id_dish_id_request_id_key",
+        "constraint_type": "u",
+        "definition": "UNIQUE (order_id, dish_id, request_id)"
+      },
+      {
+        "schema_name": "public",
+        "table_name": "order_special_requests",
+        "constraint_name": "order_special_requests_order_id_fkey",
+        "constraint_type": "f",
+        "definition": "FOREIGN KEY (order_id) REFERENCES order_personal(order_id) ON DELETE CASCADE"
+      },
+      {
+        "schema_name": "public",
+        "table_name": "order_special_requests",
+        "constraint_name": "order_special_requests_pkey",
+        "constraint_type": "p",
+        "definition": "PRIMARY KEY (order_special_id)"
+      },
+      {
+        "schema_name": "public",
+        "table_name": "order_special_requests",
+        "constraint_name": "order_special_requests_request_id_fkey",
+        "constraint_type": "f",
+        "definition": "FOREIGN KEY (request_id) REFERENCES special_requests(request_id)"
+      },
+      {
+        "schema_name": "public",
+        "table_name": "position",
+        "constraint_name": "position_pkey",
+        "constraint_type": "p",
+        "definition": "PRIMARY KEY (position_id)"
+      },
+      {
+        "schema_name": "public",
+        "table_name": "special_requests",
+        "constraint_name": "special_requests_name_key",
+        "constraint_type": "u",
+        "definition": "UNIQUE (name)"
+      },
+      {
+        "schema_name": "public",
+        "table_name": "special_requests",
+        "constraint_name": "special_requests_pkey",
+        "constraint_type": "p",
+        "definition": "PRIMARY KEY (request_id)"
+      },
+      {
+        "schema_name": "public",
+        "table_name": "supplier",
+        "constraint_name": "supplier_pkey",
+        "constraint_type": "p",
+        "definition": "PRIMARY KEY (supplier_id)"
+      }
+    ],
+    "indexes": [
+      {
+        "schema_name": "public",
+        "table_name": "app_user_establishment",
+        "index_name": "app_user_establishment_pkey",
+        "is_unique": true,
+        "is_primary": true,
+        "index_def": "CREATE UNIQUE INDEX app_user_establishment_pkey ON public.app_user_establishment USING btree (db_role_name)"
+      },
+      {
+        "schema_name": "public",
+        "table_name": "category_of_dishes",
+        "index_name": "category_of_dishes_pkey",
+        "is_unique": true,
+        "is_primary": true,
+        "index_def": "CREATE UNIQUE INDEX category_of_dishes_pkey ON public.category_of_dishes USING btree (category_id)"
+      },
+      {
+        "schema_name": "public",
+        "table_name": "city",
+        "index_name": "city_pkey",
+        "is_unique": true,
+        "is_primary": true,
+        "index_def": "CREATE UNIQUE INDEX city_pkey ON public.city USING btree (city_id)"
+      },
+      {
+        "schema_name": "public",
+        "table_name": "dish",
+        "index_name": "dish_pkey",
+        "is_unique": true,
+        "is_primary": true,
+        "index_def": "CREATE UNIQUE INDEX dish_pkey ON public.dish USING btree (dish_id)"
+      },
+      {
+        "schema_name": "public",
+        "table_name": "dish_ingredients",
+        "index_name": "dish_ingredients_pkey",
+        "is_unique": true,
+        "is_primary": true,
+        "index_def": "CREATE UNIQUE INDEX dish_ingredients_pkey ON public.dish_ingredients USING btree (dish_id, ingredient_id)"
+      },
+      {
+        "schema_name": "public",
+        "table_name": "employee",
+        "index_name": "employee_pkey",
+        "is_unique": true,
+        "is_primary": true,
+        "index_def": "CREATE UNIQUE INDEX employee_pkey ON public.employee USING btree (employee_id)"
+      },
+      {
+        "schema_name": "public",
+        "table_name": "establishment",
+        "index_name": "establishment_pkey",
+        "is_unique": true,
+        "is_primary": true,
+        "index_def": "CREATE UNIQUE INDEX establishment_pkey ON public.establishment USING btree (establishment_id)"
+      },
+      {
+        "schema_name": "public",
+        "table_name": "ingredient",
+        "index_name": "ingredient_pkey",
+        "is_unique": true,
+        "is_primary": true,
+        "index_def": "CREATE UNIQUE INDEX ingredient_pkey ON public.ingredient USING btree (ingredient_id)"
+      },
+      {
+        "schema_name": "public",
+        "table_name": "menu",
+        "index_name": "menu_pkey",
+        "is_unique": true,
+        "is_primary": true,
+        "index_def": "CREATE UNIQUE INDEX menu_pkey ON public.menu USING btree (menu_id)"
+      },
+      {
+        "schema_name": "public",
+        "table_name": "menu_content",
+        "index_name": "menu_content_pkey",
+        "is_unique": true,
+        "is_primary": true,
+        "index_def": "CREATE UNIQUE INDEX menu_content_pkey ON public.menu_content USING btree (dish_id, menu_id)"
+      },
+      {
+        "schema_name": "public",
+        "table_name": "order_personal",
+        "index_name": "order_personal_pkey",
+        "is_unique": true,
+        "is_primary": true,
+        "index_def": "CREATE UNIQUE INDEX order_personal_pkey ON public.order_personal USING btree (order_id)"
+      },
+      {
+        "schema_name": "public",
+        "table_name": "order_special_requests",
+        "index_name": "order_special_requests_order_id_dish_id_request_id_key",
+        "is_unique": true,
+        "is_primary": false,
+        "index_def": "CREATE UNIQUE INDEX order_special_requests_order_id_dish_id_request_id_key ON public.order_special_requests USING btree (order_id, dish_id, request_id)"
+      },
+      {
+        "schema_name": "public",
+        "table_name": "order_special_requests",
+        "index_name": "order_special_requests_pkey",
+        "is_unique": true,
+        "is_primary": true,
+        "index_def": "CREATE UNIQUE INDEX order_special_requests_pkey ON public.order_special_requests USING btree (order_special_id)"
+      },
+      {
+        "schema_name": "public",
+        "table_name": "position",
+        "index_name": "position_pkey",
+        "is_unique": true,
+        "is_primary": true,
+        "index_def": "CREATE UNIQUE INDEX position_pkey ON public.\"position\" USING btree (position_id)"
+      },
+      {
+        "schema_name": "public",
+        "table_name": "special_requests",
+        "index_name": "special_requests_name_key",
+        "is_unique": true,
+        "is_primary": false,
+        "index_def": "CREATE UNIQUE INDEX special_requests_name_key ON public.special_requests USING btree (name)"
+      },
+      {
+        "schema_name": "public",
+        "table_name": "special_requests",
+        "index_name": "special_requests_pkey",
+        "is_unique": true,
+        "is_primary": true,
+        "index_def": "CREATE UNIQUE INDEX special_requests_pkey ON public.special_requests USING btree (request_id)"
+      },
+      {
+        "schema_name": "public",
+        "table_name": "supplier",
+        "index_name": "supplier_pkey",
+        "is_unique": true,
+        "is_primary": true,
+        "index_def": "CREATE UNIQUE INDEX supplier_pkey ON public.supplier USING btree (supplier_id)"
+      }
+    ],
+    "routines": [
+      {
+        "schema_name": "public",
+        "name": "create_order",
+        "kind": "procedure",
+        "language": "plpgsql",
+        "security_definer": false,
+        "volatility": "v",
+        "args": "IN p_dish_id integer, IN p_quantity integer, IN p_custom_note text",
+        "result_type": null,
+        "definition": "CREATE OR REPLACE PROCEDURE public.create_order(IN p_dish_id integer, IN p_quantity integer, IN p_custom_note text DEFAULT NULL::text)\n LANGUAGE plpgsql\nAS $procedure$\nDECLARE\n  v_establishment_id INT := current_establishment_id();\n  v_ok BOOLEAN;\nBEGIN\n  IF p_quantity <= 0 THEN\n    RAISE EXCEPTION 'quantity должна быть > 0';\n  END IF;\n\n  v_ok := is_dish_available_for_establishment(v_establishment_id, p_dish_id);\n  IF NOT v_ok THEN\n    RAISE EXCEPTION 'Блюдо % недоступно в заведении %', p_dish_id, v_establishment_id;\n  END IF;\n\n  INSERT INTO order_personal(establishment_id, dish_id, quantity, custom_note)\n  VALUES (v_establishment_id, p_dish_id, p_quantity, p_custom_note);\nEND;\n$procedure$\n"
+      },
+      {
+        "schema_name": "public",
+        "name": "current_establishment_id",
+        "kind": "function",
+        "language": "sql",
+        "security_definer": true,
+        "volatility": "s",
+        "args": "",
+        "result_type": "integer",
+        "definition": "CREATE OR REPLACE FUNCTION public.current_establishment_id()\n RETURNS integer\n LANGUAGE sql\n STABLE SECURITY DEFINER\nAS $function$\n    SELECT aue.establishment_id\n    FROM app_user_establishment aue\n    WHERE aue.db_role_name = current_user\n$function$\n"
+      },
+      {
+        "schema_name": "public",
+        "name": "get_manager_establishment",
+        "kind": "function",
+        "language": "plpgsql",
+        "security_definer": true,
+        "volatility": "v",
+        "args": "",
+        "result_type": "integer",
+        "definition": "CREATE OR REPLACE FUNCTION public.get_manager_establishment()\n RETURNS integer\n LANGUAGE plpgsql\n SECURITY DEFINER\nAS $function$\nBEGIN\n    RETURN 1;\nEND;\n$function$\n"
+      },
+      {
+        "schema_name": "public",
+        "name": "is_dish_available_for_establishment",
+        "kind": "function",
+        "language": "sql",
+        "security_definer": false,
+        "volatility": "s",
+        "args": "p_establishment_id integer, p_dish_id integer",
+        "result_type": "boolean",
+        "definition": "CREATE OR REPLACE FUNCTION public.is_dish_available_for_establishment(p_establishment_id integer, p_dish_id integer)\n RETURNS boolean\n LANGUAGE sql\n STABLE\nAS $function$\n  SELECT EXISTS (\n    SELECT 1\n    FROM menu m\n    JOIN menu_content mc ON mc.menu_id = m.menu_id\n    WHERE m.establishment_id = p_establishment_id\n      AND mc.dish_id = p_dish_id\n      AND mc.is_available = TRUE\n  );\n$function$\n"
+      },
+      {
+        "schema_name": "public",
+        "name": "trg_employee_count_sync",
+        "kind": "function",
+        "language": "plpgsql",
+        "security_definer": false,
+        "volatility": "v",
+        "args": "",
+        "result_type": "trigger",
+        "definition": "CREATE OR REPLACE FUNCTION public.trg_employee_count_sync()\n RETURNS trigger\n LANGUAGE plpgsql\nAS $function$\nBEGIN\n  IF TG_OP = 'INSERT' THEN\n    UPDATE establishment\n    SET employee_count = employee_count + 1\n    WHERE establishment_id = NEW.establishment_id;\n\n  ELSIF TG_OP = 'DELETE' THEN\n    UPDATE establishment\n    SET employee_count = GREATEST(employee_count - 1, 0)\n    WHERE establishment_id = OLD.establishment_id;\n\n  ELSIF TG_OP = 'UPDATE' THEN\n    IF NEW.establishment_id IS DISTINCT FROM OLD.establishment_id THEN\n      UPDATE establishment\n      SET employee_count = GREATEST(employee_count - 1, 0)\n      WHERE establishment_id = OLD.establishment_id;\n\n      UPDATE establishment\n      SET employee_count = employee_count + 1\n      WHERE establishment_id = NEW.establishment_id;\n    END IF;\n  END IF;\n\n  RETURN NULL;\nEND;\n$function$\n"
+      },
+      {
+        "schema_name": "public",
+        "name": "trg_writeoff_ingredients_on_order_complete",
+        "kind": "function",
+        "language": "plpgsql",
+        "security_definer": false,
+        "volatility": "v",
+        "args": "",
+        "result_type": "trigger",
+        "definition": "CREATE OR REPLACE FUNCTION public.trg_writeoff_ingredients_on_order_complete()\n RETURNS trigger\n LANGUAGE plpgsql\nAS $function$\nDECLARE\n  r RECORD;\nBEGIN\n  -- Списываем ТОЛЬКО при переходе в \"Завершен\"\n  IF (TG_OP = 'UPDATE')\n     AND (OLD.status IS DISTINCT FROM 'Завершен')\n     AND (NEW.status = 'Завершен') THEN\n\n    FOR r IN\n      SELECT di.ingredient_id, (di.quantity * NEW.quantity) AS need_qty\n      FROM dish_ingredients di\n      WHERE di.dish_id = NEW.dish_id\n    LOOP\n      -- проверка остатков\n      IF (SELECT stock_quantity FROM ingredient WHERE ingredient_id = r.ingredient_id) < r.need_qty THEN\n        RAISE EXCEPTION 'Недостаточно ингредиента % для списания. Нужно %, в наличии %',\n          r.ingredient_id, r.need_qty,\n          (SELECT stock_quantity FROM ingredient WHERE ingredient_id = r.ingredient_id);\n      END IF;\n\n      UPDATE ingredient\n      SET stock_quantity = stock_quantity - r.need_qty\n      WHERE ingredient_id = r.ingredient_id;\n    END LOOP;\n  END IF;\n\n  RETURN NEW;\nEND;\n$function$\n"
+      }
+    ],
+    "triggers": [
+      {
+        "schema_name": "public",
+        "table_name": "employee",
+        "trigger_name": "t_employee_count_sync_del",
+        "definition": "CREATE TRIGGER t_employee_count_sync_del AFTER DELETE ON employee FOR EACH ROW EXECUTE FUNCTION trg_employee_count_sync()"
+      },
+      {
+        "schema_name": "public",
+        "table_name": "employee",
+        "trigger_name": "t_employee_count_sync_ins",
+        "definition": "CREATE TRIGGER t_employee_count_sync_ins AFTER INSERT ON employee FOR EACH ROW EXECUTE FUNCTION trg_employee_count_sync()"
+      },
+      {
+        "schema_name": "public",
+        "table_name": "employee",
+        "trigger_name": "t_employee_count_sync_upd",
+        "definition": "CREATE TRIGGER t_employee_count_sync_upd AFTER UPDATE OF establishment_id ON employee FOR EACH ROW EXECUTE FUNCTION trg_employee_count_sync()"
+      },
+      {
+        "schema_name": "public",
+        "table_name": "order_personal",
+        "trigger_name": "t_writeoff_ingredients_on_order_complete",
+        "definition": "CREATE TRIGGER t_writeoff_ingredients_on_order_complete AFTER UPDATE OF status ON order_personal FOR EACH ROW EXECUTE FUNCTION trg_writeoff_ingredients_on_order_complete()"
+      }
+    ],
+    "policies": [
+      {
+        "schema_name": "public",
+        "table_name": "order_personal",
+        "policy_name": "p_order_personal_cooks_select",
+        "command": "r",
+        "using_expr": "(establishment_id = current_establishment_id())",
+        "check_expr": null,
+        "roles": "cooks"
+      },
+      {
+        "schema_name": "public",
+        "table_name": "order_personal",
+        "policy_name": "p_order_personal_cooks_update",
+        "command": "w",
+        "using_expr": "(establishment_id = current_establishment_id())",
+        "check_expr": "(establishment_id = current_establishment_id())",
+        "roles": "cooks"
+      },
+      {
+        "schema_name": "public",
+        "table_name": "order_personal",
+        "policy_name": "p_order_personal_managers",
+        "command": "*",
+        "using_expr": "(establishment_id = current_establishment_id())",
+        "check_expr": "(establishment_id = current_establishment_id())",
+        "roles": "managers"
+      },
+      {
+        "schema_name": "public",
+        "table_name": "order_personal",
+        "policy_name": "p_order_personal_waiters",
+        "command": "*",
+        "using_expr": "(establishment_id = current_establishment_id())",
+        "check_expr": "(establishment_id = current_establishment_id())",
+        "roles": "waiters"
+      }
+    ],
+    "table_privileges": [
+      {
+        "table_schema": "public",
+        "table_name": "app_user_establishment",
+        "grantee": "administrators",
+        "privilege_type": "DELETE"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "app_user_establishment",
+        "grantee": "administrators",
+        "privilege_type": "INSERT"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "app_user_establishment",
+        "grantee": "administrators",
+        "privilege_type": "REFERENCES"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "app_user_establishment",
+        "grantee": "administrators",
+        "privilege_type": "SELECT"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "app_user_establishment",
+        "grantee": "administrators",
+        "privilege_type": "TRIGGER"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "app_user_establishment",
+        "grantee": "administrators",
+        "privilege_type": "TRUNCATE"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "app_user_establishment",
+        "grantee": "administrators",
+        "privilege_type": "UPDATE"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "app_user_establishment",
+        "grantee": "analysts",
+        "privilege_type": "SELECT"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "app_user_establishment",
+        "grantee": "postgres",
+        "privilege_type": "DELETE"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "app_user_establishment",
+        "grantee": "postgres",
+        "privilege_type": "INSERT"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "app_user_establishment",
+        "grantee": "postgres",
+        "privilege_type": "REFERENCES"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "app_user_establishment",
+        "grantee": "postgres",
+        "privilege_type": "SELECT"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "app_user_establishment",
+        "grantee": "postgres",
+        "privilege_type": "TRIGGER"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "app_user_establishment",
+        "grantee": "postgres",
+        "privilege_type": "TRUNCATE"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "app_user_establishment",
+        "grantee": "postgres",
+        "privilege_type": "UPDATE"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "category_of_dishes",
+        "grantee": "administrators",
+        "privilege_type": "DELETE"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "category_of_dishes",
+        "grantee": "administrators",
+        "privilege_type": "INSERT"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "category_of_dishes",
+        "grantee": "administrators",
+        "privilege_type": "REFERENCES"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "category_of_dishes",
+        "grantee": "administrators",
+        "privilege_type": "SELECT"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "category_of_dishes",
+        "grantee": "administrators",
+        "privilege_type": "TRIGGER"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "category_of_dishes",
+        "grantee": "administrators",
+        "privilege_type": "TRUNCATE"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "category_of_dishes",
+        "grantee": "administrators",
+        "privilege_type": "UPDATE"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "category_of_dishes",
+        "grantee": "analysts",
+        "privilege_type": "SELECT"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "category_of_dishes",
+        "grantee": "managers",
+        "privilege_type": "SELECT"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "category_of_dishes",
+        "grantee": "postgres",
+        "privilege_type": "DELETE"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "category_of_dishes",
+        "grantee": "postgres",
+        "privilege_type": "INSERT"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "category_of_dishes",
+        "grantee": "postgres",
+        "privilege_type": "REFERENCES"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "category_of_dishes",
+        "grantee": "postgres",
+        "privilege_type": "SELECT"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "category_of_dishes",
+        "grantee": "postgres",
+        "privilege_type": "TRIGGER"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "category_of_dishes",
+        "grantee": "postgres",
+        "privilege_type": "TRUNCATE"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "category_of_dishes",
+        "grantee": "postgres",
+        "privilege_type": "UPDATE"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "city",
+        "grantee": "administrators",
+        "privilege_type": "DELETE"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "city",
+        "grantee": "administrators",
+        "privilege_type": "INSERT"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "city",
+        "grantee": "administrators",
+        "privilege_type": "REFERENCES"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "city",
+        "grantee": "administrators",
+        "privilege_type": "SELECT"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "city",
+        "grantee": "administrators",
+        "privilege_type": "TRIGGER"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "city",
+        "grantee": "administrators",
+        "privilege_type": "TRUNCATE"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "city",
+        "grantee": "administrators",
+        "privilege_type": "UPDATE"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "city",
+        "grantee": "analysts",
+        "privilege_type": "SELECT"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "city",
+        "grantee": "postgres",
+        "privilege_type": "DELETE"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "city",
+        "grantee": "postgres",
+        "privilege_type": "INSERT"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "city",
+        "grantee": "postgres",
+        "privilege_type": "REFERENCES"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "city",
+        "grantee": "postgres",
+        "privilege_type": "SELECT"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "city",
+        "grantee": "postgres",
+        "privilege_type": "TRIGGER"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "city",
+        "grantee": "postgres",
+        "privilege_type": "TRUNCATE"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "city",
+        "grantee": "postgres",
+        "privilege_type": "UPDATE"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "cook_ingredients_view",
+        "grantee": "administrators",
+        "privilege_type": "DELETE"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "cook_ingredients_view",
+        "grantee": "administrators",
+        "privilege_type": "INSERT"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "cook_ingredients_view",
+        "grantee": "administrators",
+        "privilege_type": "REFERENCES"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "cook_ingredients_view",
+        "grantee": "administrators",
+        "privilege_type": "SELECT"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "cook_ingredients_view",
+        "grantee": "administrators",
+        "privilege_type": "TRIGGER"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "cook_ingredients_view",
+        "grantee": "administrators",
+        "privilege_type": "TRUNCATE"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "cook_ingredients_view",
+        "grantee": "administrators",
+        "privilege_type": "UPDATE"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "cook_ingredients_view",
+        "grantee": "analysts",
+        "privilege_type": "SELECT"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "cook_ingredients_view",
+        "grantee": "cooks",
+        "privilege_type": "SELECT"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "cook_ingredients_view",
+        "grantee": "postgres",
+        "privilege_type": "DELETE"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "cook_ingredients_view",
+        "grantee": "postgres",
+        "privilege_type": "INSERT"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "cook_ingredients_view",
+        "grantee": "postgres",
+        "privilege_type": "REFERENCES"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "cook_ingredients_view",
+        "grantee": "postgres",
+        "privilege_type": "SELECT"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "cook_ingredients_view",
+        "grantee": "postgres",
+        "privilege_type": "TRIGGER"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "cook_ingredients_view",
+        "grantee": "postgres",
+        "privilege_type": "TRUNCATE"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "cook_ingredients_view",
+        "grantee": "postgres",
+        "privilege_type": "UPDATE"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "cook_orders_view",
+        "grantee": "administrators",
+        "privilege_type": "DELETE"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "cook_orders_view",
+        "grantee": "administrators",
+        "privilege_type": "INSERT"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "cook_orders_view",
+        "grantee": "administrators",
+        "privilege_type": "REFERENCES"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "cook_orders_view",
+        "grantee": "administrators",
+        "privilege_type": "SELECT"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "cook_orders_view",
+        "grantee": "administrators",
+        "privilege_type": "TRIGGER"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "cook_orders_view",
+        "grantee": "administrators",
+        "privilege_type": "TRUNCATE"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "cook_orders_view",
+        "grantee": "administrators",
+        "privilege_type": "UPDATE"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "cook_orders_view",
+        "grantee": "analysts",
+        "privilege_type": "SELECT"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "cook_orders_view",
+        "grantee": "cooks",
+        "privilege_type": "SELECT"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "cook_orders_view",
+        "grantee": "postgres",
+        "privilege_type": "DELETE"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "cook_orders_view",
+        "grantee": "postgres",
+        "privilege_type": "INSERT"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "cook_orders_view",
+        "grantee": "postgres",
+        "privilege_type": "REFERENCES"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "cook_orders_view",
+        "grantee": "postgres",
+        "privilege_type": "SELECT"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "cook_orders_view",
+        "grantee": "postgres",
+        "privilege_type": "TRIGGER"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "cook_orders_view",
+        "grantee": "postgres",
+        "privilege_type": "TRUNCATE"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "cook_orders_view",
+        "grantee": "postgres",
+        "privilege_type": "UPDATE"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "dish",
+        "grantee": "administrators",
+        "privilege_type": "DELETE"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "dish",
+        "grantee": "administrators",
+        "privilege_type": "INSERT"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "dish",
+        "grantee": "administrators",
+        "privilege_type": "REFERENCES"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "dish",
+        "grantee": "administrators",
+        "privilege_type": "SELECT"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "dish",
+        "grantee": "administrators",
+        "privilege_type": "TRIGGER"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "dish",
+        "grantee": "administrators",
+        "privilege_type": "TRUNCATE"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "dish",
+        "grantee": "administrators",
+        "privilege_type": "UPDATE"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "dish",
+        "grantee": "analysts",
+        "privilege_type": "SELECT"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "dish",
+        "grantee": "managers",
+        "privilege_type": "SELECT"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "dish",
+        "grantee": "postgres",
+        "privilege_type": "DELETE"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "dish",
+        "grantee": "postgres",
+        "privilege_type": "INSERT"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "dish",
+        "grantee": "postgres",
+        "privilege_type": "REFERENCES"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "dish",
+        "grantee": "postgres",
+        "privilege_type": "SELECT"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "dish",
+        "grantee": "postgres",
+        "privilege_type": "TRIGGER"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "dish",
+        "grantee": "postgres",
+        "privilege_type": "TRUNCATE"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "dish",
+        "grantee": "postgres",
+        "privilege_type": "UPDATE"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "dish_ingredients",
+        "grantee": "administrators",
+        "privilege_type": "DELETE"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "dish_ingredients",
+        "grantee": "administrators",
+        "privilege_type": "INSERT"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "dish_ingredients",
+        "grantee": "administrators",
+        "privilege_type": "REFERENCES"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "dish_ingredients",
+        "grantee": "administrators",
+        "privilege_type": "SELECT"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "dish_ingredients",
+        "grantee": "administrators",
+        "privilege_type": "TRIGGER"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "dish_ingredients",
+        "grantee": "administrators",
+        "privilege_type": "TRUNCATE"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "dish_ingredients",
+        "grantee": "administrators",
+        "privilege_type": "UPDATE"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "dish_ingredients",
+        "grantee": "analysts",
+        "privilege_type": "SELECT"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "dish_ingredients",
+        "grantee": "cooks",
+        "privilege_type": "SELECT"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "dish_ingredients",
+        "grantee": "managers",
+        "privilege_type": "SELECT"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "dish_ingredients",
+        "grantee": "postgres",
+        "privilege_type": "DELETE"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "dish_ingredients",
+        "grantee": "postgres",
+        "privilege_type": "INSERT"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "dish_ingredients",
+        "grantee": "postgres",
+        "privilege_type": "REFERENCES"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "dish_ingredients",
+        "grantee": "postgres",
+        "privilege_type": "SELECT"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "dish_ingredients",
+        "grantee": "postgres",
+        "privilege_type": "TRIGGER"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "dish_ingredients",
+        "grantee": "postgres",
+        "privilege_type": "TRUNCATE"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "dish_ingredients",
+        "grantee": "postgres",
+        "privilege_type": "UPDATE"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "employee",
+        "grantee": "administrators",
+        "privilege_type": "DELETE"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "employee",
+        "grantee": "administrators",
+        "privilege_type": "INSERT"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "employee",
+        "grantee": "administrators",
+        "privilege_type": "REFERENCES"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "employee",
+        "grantee": "administrators",
+        "privilege_type": "SELECT"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "employee",
+        "grantee": "administrators",
+        "privilege_type": "TRIGGER"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "employee",
+        "grantee": "administrators",
+        "privilege_type": "TRUNCATE"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "employee",
+        "grantee": "administrators",
+        "privilege_type": "UPDATE"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "employee",
+        "grantee": "analysts",
+        "privilege_type": "SELECT"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "employee",
+        "grantee": "postgres",
+        "privilege_type": "DELETE"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "employee",
+        "grantee": "postgres",
+        "privilege_type": "INSERT"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "employee",
+        "grantee": "postgres",
+        "privilege_type": "REFERENCES"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "employee",
+        "grantee": "postgres",
+        "privilege_type": "SELECT"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "employee",
+        "grantee": "postgres",
+        "privilege_type": "TRIGGER"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "employee",
+        "grantee": "postgres",
+        "privilege_type": "TRUNCATE"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "employee",
+        "grantee": "postgres",
+        "privilege_type": "UPDATE"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "establishment",
+        "grantee": "administrators",
+        "privilege_type": "DELETE"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "establishment",
+        "grantee": "administrators",
+        "privilege_type": "INSERT"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "establishment",
+        "grantee": "administrators",
+        "privilege_type": "REFERENCES"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "establishment",
+        "grantee": "administrators",
+        "privilege_type": "SELECT"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "establishment",
+        "grantee": "administrators",
+        "privilege_type": "TRIGGER"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "establishment",
+        "grantee": "administrators",
+        "privilege_type": "TRUNCATE"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "establishment",
+        "grantee": "administrators",
+        "privilege_type": "UPDATE"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "establishment",
+        "grantee": "analysts",
+        "privilege_type": "SELECT"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "establishment",
+        "grantee": "postgres",
+        "privilege_type": "DELETE"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "establishment",
+        "grantee": "postgres",
+        "privilege_type": "INSERT"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "establishment",
+        "grantee": "postgres",
+        "privilege_type": "REFERENCES"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "establishment",
+        "grantee": "postgres",
+        "privilege_type": "SELECT"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "establishment",
+        "grantee": "postgres",
+        "privilege_type": "TRIGGER"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "establishment",
+        "grantee": "postgres",
+        "privilege_type": "TRUNCATE"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "establishment",
+        "grantee": "postgres",
+        "privilege_type": "UPDATE"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "ingredient",
+        "grantee": "administrators",
+        "privilege_type": "DELETE"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "ingredient",
+        "grantee": "administrators",
+        "privilege_type": "INSERT"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "ingredient",
+        "grantee": "administrators",
+        "privilege_type": "REFERENCES"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "ingredient",
+        "grantee": "administrators",
+        "privilege_type": "SELECT"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "ingredient",
+        "grantee": "administrators",
+        "privilege_type": "TRIGGER"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "ingredient",
+        "grantee": "administrators",
+        "privilege_type": "TRUNCATE"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "ingredient",
+        "grantee": "administrators",
+        "privilege_type": "UPDATE"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "ingredient",
+        "grantee": "analysts",
+        "privilege_type": "SELECT"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "ingredient",
+        "grantee": "managers",
+        "privilege_type": "SELECT"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "ingredient",
+        "grantee": "postgres",
+        "privilege_type": "DELETE"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "ingredient",
+        "grantee": "postgres",
+        "privilege_type": "INSERT"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "ingredient",
+        "grantee": "postgres",
+        "privilege_type": "REFERENCES"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "ingredient",
+        "grantee": "postgres",
+        "privilege_type": "SELECT"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "ingredient",
+        "grantee": "postgres",
+        "privilege_type": "TRIGGER"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "ingredient",
+        "grantee": "postgres",
+        "privilege_type": "TRUNCATE"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "ingredient",
+        "grantee": "postgres",
+        "privilege_type": "UPDATE"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "manager_establishment_view",
+        "grantee": "administrators",
+        "privilege_type": "DELETE"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "manager_establishment_view",
+        "grantee": "administrators",
+        "privilege_type": "INSERT"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "manager_establishment_view",
+        "grantee": "administrators",
+        "privilege_type": "REFERENCES"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "manager_establishment_view",
+        "grantee": "administrators",
+        "privilege_type": "SELECT"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "manager_establishment_view",
+        "grantee": "administrators",
+        "privilege_type": "TRIGGER"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "manager_establishment_view",
+        "grantee": "administrators",
+        "privilege_type": "TRUNCATE"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "manager_establishment_view",
+        "grantee": "administrators",
+        "privilege_type": "UPDATE"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "manager_establishment_view",
+        "grantee": "analysts",
+        "privilege_type": "SELECT"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "manager_establishment_view",
+        "grantee": "managers",
+        "privilege_type": "SELECT"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "manager_establishment_view",
+        "grantee": "postgres",
+        "privilege_type": "DELETE"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "manager_establishment_view",
+        "grantee": "postgres",
+        "privilege_type": "INSERT"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "manager_establishment_view",
+        "grantee": "postgres",
+        "privilege_type": "REFERENCES"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "manager_establishment_view",
+        "grantee": "postgres",
+        "privilege_type": "SELECT"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "manager_establishment_view",
+        "grantee": "postgres",
+        "privilege_type": "TRIGGER"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "manager_establishment_view",
+        "grantee": "postgres",
+        "privilege_type": "TRUNCATE"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "manager_establishment_view",
+        "grantee": "postgres",
+        "privilege_type": "UPDATE"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "manager_orders_view",
+        "grantee": "administrators",
+        "privilege_type": "DELETE"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "manager_orders_view",
+        "grantee": "administrators",
+        "privilege_type": "INSERT"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "manager_orders_view",
+        "grantee": "administrators",
+        "privilege_type": "REFERENCES"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "manager_orders_view",
+        "grantee": "administrators",
+        "privilege_type": "SELECT"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "manager_orders_view",
+        "grantee": "administrators",
+        "privilege_type": "TRIGGER"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "manager_orders_view",
+        "grantee": "administrators",
+        "privilege_type": "TRUNCATE"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "manager_orders_view",
+        "grantee": "administrators",
+        "privilege_type": "UPDATE"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "manager_orders_view",
+        "grantee": "analysts",
+        "privilege_type": "SELECT"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "manager_orders_view",
+        "grantee": "managers",
+        "privilege_type": "DELETE"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "manager_orders_view",
+        "grantee": "managers",
+        "privilege_type": "INSERT"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "manager_orders_view",
+        "grantee": "managers",
+        "privilege_type": "SELECT"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "manager_orders_view",
+        "grantee": "managers",
+        "privilege_type": "UPDATE"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "manager_orders_view",
+        "grantee": "postgres",
+        "privilege_type": "DELETE"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "manager_orders_view",
+        "grantee": "postgres",
+        "privilege_type": "INSERT"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "manager_orders_view",
+        "grantee": "postgres",
+        "privilege_type": "REFERENCES"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "manager_orders_view",
+        "grantee": "postgres",
+        "privilege_type": "SELECT"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "manager_orders_view",
+        "grantee": "postgres",
+        "privilege_type": "TRIGGER"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "manager_orders_view",
+        "grantee": "postgres",
+        "privilege_type": "TRUNCATE"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "manager_orders_view",
+        "grantee": "postgres",
+        "privilege_type": "UPDATE"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "menu",
+        "grantee": "administrators",
+        "privilege_type": "DELETE"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "menu",
+        "grantee": "administrators",
+        "privilege_type": "INSERT"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "menu",
+        "grantee": "administrators",
+        "privilege_type": "REFERENCES"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "menu",
+        "grantee": "administrators",
+        "privilege_type": "SELECT"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "menu",
+        "grantee": "administrators",
+        "privilege_type": "TRIGGER"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "menu",
+        "grantee": "administrators",
+        "privilege_type": "TRUNCATE"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "menu",
+        "grantee": "administrators",
+        "privilege_type": "UPDATE"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "menu",
+        "grantee": "analysts",
+        "privilege_type": "SELECT"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "menu",
+        "grantee": "managers",
+        "privilege_type": "SELECT"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "menu",
+        "grantee": "postgres",
+        "privilege_type": "DELETE"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "menu",
+        "grantee": "postgres",
+        "privilege_type": "INSERT"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "menu",
+        "grantee": "postgres",
+        "privilege_type": "REFERENCES"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "menu",
+        "grantee": "postgres",
+        "privilege_type": "SELECT"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "menu",
+        "grantee": "postgres",
+        "privilege_type": "TRIGGER"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "menu",
+        "grantee": "postgres",
+        "privilege_type": "TRUNCATE"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "menu",
+        "grantee": "postgres",
+        "privilege_type": "UPDATE"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "menu_content",
+        "grantee": "administrators",
+        "privilege_type": "DELETE"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "menu_content",
+        "grantee": "administrators",
+        "privilege_type": "INSERT"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "menu_content",
+        "grantee": "administrators",
+        "privilege_type": "REFERENCES"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "menu_content",
+        "grantee": "administrators",
+        "privilege_type": "SELECT"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "menu_content",
+        "grantee": "administrators",
+        "privilege_type": "TRIGGER"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "menu_content",
+        "grantee": "administrators",
+        "privilege_type": "TRUNCATE"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "menu_content",
+        "grantee": "administrators",
+        "privilege_type": "UPDATE"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "menu_content",
+        "grantee": "analysts",
+        "privilege_type": "SELECT"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "menu_content",
+        "grantee": "managers",
+        "privilege_type": "SELECT"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "menu_content",
+        "grantee": "postgres",
+        "privilege_type": "DELETE"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "menu_content",
+        "grantee": "postgres",
+        "privilege_type": "INSERT"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "menu_content",
+        "grantee": "postgres",
+        "privilege_type": "REFERENCES"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "menu_content",
+        "grantee": "postgres",
+        "privilege_type": "SELECT"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "menu_content",
+        "grantee": "postgres",
+        "privilege_type": "TRIGGER"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "menu_content",
+        "grantee": "postgres",
+        "privilege_type": "TRUNCATE"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "menu_content",
+        "grantee": "postgres",
+        "privilege_type": "UPDATE"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "order_personal",
+        "grantee": "administrators",
+        "privilege_type": "DELETE"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "order_personal",
+        "grantee": "administrators",
+        "privilege_type": "INSERT"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "order_personal",
+        "grantee": "administrators",
+        "privilege_type": "REFERENCES"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "order_personal",
+        "grantee": "administrators",
+        "privilege_type": "SELECT"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "order_personal",
+        "grantee": "administrators",
+        "privilege_type": "TRIGGER"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "order_personal",
+        "grantee": "administrators",
+        "privilege_type": "TRUNCATE"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "order_personal",
+        "grantee": "administrators",
+        "privilege_type": "UPDATE"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "order_personal",
+        "grantee": "postgres",
+        "privilege_type": "DELETE"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "order_personal",
+        "grantee": "postgres",
+        "privilege_type": "INSERT"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "order_personal",
+        "grantee": "postgres",
+        "privilege_type": "REFERENCES"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "order_personal",
+        "grantee": "postgres",
+        "privilege_type": "SELECT"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "order_personal",
+        "grantee": "postgres",
+        "privilege_type": "TRIGGER"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "order_personal",
+        "grantee": "postgres",
+        "privilege_type": "TRUNCATE"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "order_personal",
+        "grantee": "postgres",
+        "privilege_type": "UPDATE"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "order_personal",
+        "grantee": "waiters",
+        "privilege_type": "INSERT"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "order_special_requests",
+        "grantee": "administrators",
+        "privilege_type": "DELETE"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "order_special_requests",
+        "grantee": "administrators",
+        "privilege_type": "INSERT"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "order_special_requests",
+        "grantee": "administrators",
+        "privilege_type": "REFERENCES"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "order_special_requests",
+        "grantee": "administrators",
+        "privilege_type": "SELECT"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "order_special_requests",
+        "grantee": "administrators",
+        "privilege_type": "TRIGGER"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "order_special_requests",
+        "grantee": "administrators",
+        "privilege_type": "TRUNCATE"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "order_special_requests",
+        "grantee": "administrators",
+        "privilege_type": "UPDATE"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "order_special_requests",
+        "grantee": "analysts",
+        "privilege_type": "SELECT"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "order_special_requests",
+        "grantee": "postgres",
+        "privilege_type": "DELETE"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "order_special_requests",
+        "grantee": "postgres",
+        "privilege_type": "INSERT"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "order_special_requests",
+        "grantee": "postgres",
+        "privilege_type": "REFERENCES"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "order_special_requests",
+        "grantee": "postgres",
+        "privilege_type": "SELECT"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "order_special_requests",
+        "grantee": "postgres",
+        "privilege_type": "TRIGGER"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "order_special_requests",
+        "grantee": "postgres",
+        "privilege_type": "TRUNCATE"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "order_special_requests",
+        "grantee": "postgres",
+        "privilege_type": "UPDATE"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "order_special_requests",
+        "grantee": "waiters",
+        "privilege_type": "INSERT"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "position",
+        "grantee": "administrators",
+        "privilege_type": "DELETE"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "position",
+        "grantee": "administrators",
+        "privilege_type": "INSERT"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "position",
+        "grantee": "administrators",
+        "privilege_type": "REFERENCES"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "position",
+        "grantee": "administrators",
+        "privilege_type": "SELECT"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "position",
+        "grantee": "administrators",
+        "privilege_type": "TRIGGER"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "position",
+        "grantee": "administrators",
+        "privilege_type": "TRUNCATE"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "position",
+        "grantee": "administrators",
+        "privilege_type": "UPDATE"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "position",
+        "grantee": "analysts",
+        "privilege_type": "SELECT"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "position",
+        "grantee": "postgres",
+        "privilege_type": "DELETE"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "position",
+        "grantee": "postgres",
+        "privilege_type": "INSERT"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "position",
+        "grantee": "postgres",
+        "privilege_type": "REFERENCES"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "position",
+        "grantee": "postgres",
+        "privilege_type": "SELECT"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "position",
+        "grantee": "postgres",
+        "privilege_type": "TRIGGER"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "position",
+        "grantee": "postgres",
+        "privilege_type": "TRUNCATE"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "position",
+        "grantee": "postgres",
+        "privilege_type": "UPDATE"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "special_requests",
+        "grantee": "administrators",
+        "privilege_type": "DELETE"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "special_requests",
+        "grantee": "administrators",
+        "privilege_type": "INSERT"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "special_requests",
+        "grantee": "administrators",
+        "privilege_type": "REFERENCES"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "special_requests",
+        "grantee": "administrators",
+        "privilege_type": "SELECT"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "special_requests",
+        "grantee": "administrators",
+        "privilege_type": "TRIGGER"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "special_requests",
+        "grantee": "administrators",
+        "privilege_type": "TRUNCATE"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "special_requests",
+        "grantee": "administrators",
+        "privilege_type": "UPDATE"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "special_requests",
+        "grantee": "analysts",
+        "privilege_type": "SELECT"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "special_requests",
+        "grantee": "postgres",
+        "privilege_type": "DELETE"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "special_requests",
+        "grantee": "postgres",
+        "privilege_type": "INSERT"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "special_requests",
+        "grantee": "postgres",
+        "privilege_type": "REFERENCES"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "special_requests",
+        "grantee": "postgres",
+        "privilege_type": "SELECT"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "special_requests",
+        "grantee": "postgres",
+        "privilege_type": "TRIGGER"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "special_requests",
+        "grantee": "postgres",
+        "privilege_type": "TRUNCATE"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "special_requests",
+        "grantee": "postgres",
+        "privilege_type": "UPDATE"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "special_requests",
+        "grantee": "waiters",
+        "privilege_type": "SELECT"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "supplier",
+        "grantee": "administrators",
+        "privilege_type": "DELETE"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "supplier",
+        "grantee": "administrators",
+        "privilege_type": "INSERT"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "supplier",
+        "grantee": "administrators",
+        "privilege_type": "REFERENCES"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "supplier",
+        "grantee": "administrators",
+        "privilege_type": "SELECT"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "supplier",
+        "grantee": "administrators",
+        "privilege_type": "TRIGGER"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "supplier",
+        "grantee": "administrators",
+        "privilege_type": "TRUNCATE"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "supplier",
+        "grantee": "administrators",
+        "privilege_type": "UPDATE"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "supplier",
+        "grantee": "analysts",
+        "privilege_type": "SELECT"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "supplier",
+        "grantee": "postgres",
+        "privilege_type": "DELETE"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "supplier",
+        "grantee": "postgres",
+        "privilege_type": "INSERT"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "supplier",
+        "grantee": "postgres",
+        "privilege_type": "REFERENCES"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "supplier",
+        "grantee": "postgres",
+        "privilege_type": "SELECT"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "supplier",
+        "grantee": "postgres",
+        "privilege_type": "TRIGGER"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "supplier",
+        "grantee": "postgres",
+        "privilege_type": "TRUNCATE"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "supplier",
+        "grantee": "postgres",
+        "privilege_type": "UPDATE"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "waiter_menu_view",
+        "grantee": "administrators",
+        "privilege_type": "DELETE"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "waiter_menu_view",
+        "grantee": "administrators",
+        "privilege_type": "INSERT"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "waiter_menu_view",
+        "grantee": "administrators",
+        "privilege_type": "REFERENCES"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "waiter_menu_view",
+        "grantee": "administrators",
+        "privilege_type": "SELECT"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "waiter_menu_view",
+        "grantee": "administrators",
+        "privilege_type": "TRIGGER"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "waiter_menu_view",
+        "grantee": "administrators",
+        "privilege_type": "TRUNCATE"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "waiter_menu_view",
+        "grantee": "administrators",
+        "privilege_type": "UPDATE"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "waiter_menu_view",
+        "grantee": "analysts",
+        "privilege_type": "SELECT"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "waiter_menu_view",
+        "grantee": "postgres",
+        "privilege_type": "DELETE"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "waiter_menu_view",
+        "grantee": "postgres",
+        "privilege_type": "INSERT"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "waiter_menu_view",
+        "grantee": "postgres",
+        "privilege_type": "REFERENCES"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "waiter_menu_view",
+        "grantee": "postgres",
+        "privilege_type": "SELECT"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "waiter_menu_view",
+        "grantee": "postgres",
+        "privilege_type": "TRIGGER"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "waiter_menu_view",
+        "grantee": "postgres",
+        "privilege_type": "TRUNCATE"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "waiter_menu_view",
+        "grantee": "postgres",
+        "privilege_type": "UPDATE"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "waiter_menu_view",
+        "grantee": "waiters",
+        "privilege_type": "SELECT"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "waiter_orders_view",
+        "grantee": "administrators",
+        "privilege_type": "DELETE"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "waiter_orders_view",
+        "grantee": "administrators",
+        "privilege_type": "INSERT"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "waiter_orders_view",
+        "grantee": "administrators",
+        "privilege_type": "REFERENCES"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "waiter_orders_view",
+        "grantee": "administrators",
+        "privilege_type": "SELECT"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "waiter_orders_view",
+        "grantee": "administrators",
+        "privilege_type": "TRIGGER"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "waiter_orders_view",
+        "grantee": "administrators",
+        "privilege_type": "TRUNCATE"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "waiter_orders_view",
+        "grantee": "administrators",
+        "privilege_type": "UPDATE"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "waiter_orders_view",
+        "grantee": "analysts",
+        "privilege_type": "SELECT"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "waiter_orders_view",
+        "grantee": "postgres",
+        "privilege_type": "DELETE"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "waiter_orders_view",
+        "grantee": "postgres",
+        "privilege_type": "INSERT"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "waiter_orders_view",
+        "grantee": "postgres",
+        "privilege_type": "REFERENCES"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "waiter_orders_view",
+        "grantee": "postgres",
+        "privilege_type": "SELECT"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "waiter_orders_view",
+        "grantee": "postgres",
+        "privilege_type": "TRIGGER"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "waiter_orders_view",
+        "grantee": "postgres",
+        "privilege_type": "TRUNCATE"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "waiter_orders_view",
+        "grantee": "postgres",
+        "privilege_type": "UPDATE"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "waiter_orders_view",
+        "grantee": "waiters",
+        "privilege_type": "INSERT"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "waiter_orders_view",
+        "grantee": "waiters",
+        "privilege_type": "SELECT"
+      }
+    ]
+  },
+  "analysis": {
+    "tables_without_pk": [],
+    "fk_tables_without_any_index": [],
+    "rls_tables": [
+      {
+        "schema": "public",
+        "table": "order_personal",
+        "rls_forced": true,
+        "policies": 4
+      }
+    ]
+  }
+}

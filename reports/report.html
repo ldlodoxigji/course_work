@@ -1,0 +1,222 @@
+
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <title>Metadata Report</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 24px; }
+    h1,h2 { margin: 0.3em 0; }
+    .muted { color: #666; }
+    table { border-collapse: collapse; width: 100%; margin: 12px 0 24px; }
+    th, td { border: 1px solid #ddd; padding: 8px; vertical-align: top; }
+    th { background: #f5f5f5; text-align: left; }
+    code { background: #f6f6f6; padding: 1px 4px; border-radius: 4px; }
+  </style>
+</head>
+<body>
+  <h1>Отчёт по метаданным PostgreSQL</h1>
+  <p class="muted">
+    База: <b>bd_one</b> · Пользователь: <b>postgres</b><br/>
+    Версия: <code>PostgreSQL 17.6 on x86_64-windows, compiled by msvc-19.44.35213, 64-bit</code>
+  </p>
+
+  <h2>Схемы</h2>
+  <ul>
+    
+      <li>public</li>
+    
+  </ul>
+
+  <h2>Таблицы</h2>
+  <table>
+    <tr><th>Схема</th><th>Таблица</th><th>RLS</th></tr>
+    
+      <tr>
+        <td>public</td>
+        <td>app_user_establishment</td>
+        <td>OFF</td>
+      </tr>
+    
+      <tr>
+        <td>public</td>
+        <td>category_of_dishes</td>
+        <td>OFF</td>
+      </tr>
+    
+      <tr>
+        <td>public</td>
+        <td>city</td>
+        <td>OFF</td>
+      </tr>
+    
+      <tr>
+        <td>public</td>
+        <td>dish</td>
+        <td>OFF</td>
+      </tr>
+    
+      <tr>
+        <td>public</td>
+        <td>dish_ingredients</td>
+        <td>OFF</td>
+      </tr>
+    
+      <tr>
+        <td>public</td>
+        <td>employee</td>
+        <td>OFF</td>
+      </tr>
+    
+      <tr>
+        <td>public</td>
+        <td>establishment</td>
+        <td>OFF</td>
+      </tr>
+    
+      <tr>
+        <td>public</td>
+        <td>ingredient</td>
+        <td>OFF</td>
+      </tr>
+    
+      <tr>
+        <td>public</td>
+        <td>menu</td>
+        <td>OFF</td>
+      </tr>
+    
+      <tr>
+        <td>public</td>
+        <td>menu_content</td>
+        <td>OFF</td>
+      </tr>
+    
+      <tr>
+        <td>public</td>
+        <td>order_personal</td>
+        <td>ON</td>
+      </tr>
+    
+      <tr>
+        <td>public</td>
+        <td>order_special_requests</td>
+        <td>OFF</td>
+      </tr>
+    
+      <tr>
+        <td>public</td>
+        <td>position</td>
+        <td>OFF</td>
+      </tr>
+    
+      <tr>
+        <td>public</td>
+        <td>special_requests</td>
+        <td>OFF</td>
+      </tr>
+    
+      <tr>
+        <td>public</td>
+        <td>supplier</td>
+        <td>OFF</td>
+      </tr>
+    
+  </table>
+
+  <h2>Представления (Views)</h2>
+  <table>
+    <tr><th>Схема</th><th>View</th></tr>
+    
+      <tr><td>public</td><td>cook_ingredients_view</td></tr>
+    
+      <tr><td>public</td><td>cook_orders_view</td></tr>
+    
+      <tr><td>public</td><td>manager_establishment_view</td></tr>
+    
+      <tr><td>public</td><td>manager_orders_view</td></tr>
+    
+      <tr><td>public</td><td>waiter_menu_view</td></tr>
+    
+      <tr><td>public</td><td>waiter_orders_view</td></tr>
+    
+  </table>
+
+  <h2>Функции / Процедуры</h2>
+  <table>
+    <tr><th>Схема</th><th>Имя</th><th>Тип</th><th>Язык</th><th>Security definer</th><th>Сигнатура</th></tr>
+    
+      <tr>
+        <td>public</td>
+        <td>create_order</td>
+        <td>procedure</td>
+        <td>plpgsql</td>
+        <td>NO</td>
+        <td><code>create_order(IN p_dish_id integer, IN p_quantity integer, IN p_custom_note text)</code></td>
+      </tr>
+    
+      <tr>
+        <td>public</td>
+        <td>current_establishment_id</td>
+        <td>function</td>
+        <td>sql</td>
+        <td>YES</td>
+        <td><code>current_establishment_id()</code></td>
+      </tr>
+    
+      <tr>
+        <td>public</td>
+        <td>get_manager_establishment</td>
+        <td>function</td>
+        <td>plpgsql</td>
+        <td>YES</td>
+        <td><code>get_manager_establishment()</code></td>
+      </tr>
+    
+      <tr>
+        <td>public</td>
+        <td>is_dish_available_for_establishment</td>
+        <td>function</td>
+        <td>sql</td>
+        <td>NO</td>
+        <td><code>is_dish_available_for_establishment(p_establishment_id integer, p_dish_id integer)</code></td>
+      </tr>
+    
+      <tr>
+        <td>public</td>
+        <td>trg_employee_count_sync</td>
+        <td>function</td>
+        <td>plpgsql</td>
+        <td>NO</td>
+        <td><code>trg_employee_count_sync()</code></td>
+      </tr>
+    
+      <tr>
+        <td>public</td>
+        <td>trg_writeoff_ingredients_on_order_complete</td>
+        <td>function</td>
+        <td>plpgsql</td>
+        <td>NO</td>
+        <td><code>trg_writeoff_ingredients_on_order_complete()</code></td>
+      </tr>
+    
+  </table>
+
+  <h2>Анализ</h2>
+  <h3>Таблицы без PK</h3>
+  <ul>
+    
+      <li class="muted">нет</li>
+    
+  </ul>
+
+  <h3>RLS таблицы</h3>
+  <table>
+    <tr><th>Таблица</th><th>FORCE</th><th>Политик</th></tr>
+    
+      <tr><td>public.order_personal</td><td>True</td><td>4</td></tr>
+    
+  </table>
+
+</body>
+</html>
